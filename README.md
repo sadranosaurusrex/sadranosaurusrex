@@ -2,8 +2,6 @@
 
 # Hi, I'm Sadra 👋 | سلام، من صدرام
 
-**`sudo apt install Sadranosaurusrex`**
-
 Computer Engineering student & software developer building across **Flutter**, **Systems / x86-64 Assembly**, **Java / LibGDX**, **Python**, and **.NET**.
 
 [English](#english) · [فارسی](#persian)
