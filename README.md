@@ -2,18 +2,17 @@
 
 # Hi, I'm Sadra 👋
 
-**`sudo apt install Sadranosaurusrex`**
+**Computer Engineering Undergraduate · Sharif University of Technology**
 
-Computer Engineering student & software developer building across **Flutter**, **Systems / x86-64 Assembly**, **Java / LibGDX**, **Python**, and **.NET**.
+Systems & low-level performance (**C · x86-64 AVX2/FMA**), ML engineering (**Python · NumPy**), and cross-platform software (**Flutter · Java · .NET**).
 
 <p>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Assembly-x86--64%20AVX2%2FFMA-654FF0?style=flat-square" alt="x86-64 Assembly" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Assembly-x86--64%20%2F%20MIPS-525252?style=flat-square" alt="Assembly" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
 </p>
@@ -22,72 +21,49 @@ Computer Engineering student & software developer building across **Flutter**, *
 
 ---
 
-## Project Map at a Glance
+## Featured Projects
 
-### ⭐ Featured Highlights
-
-| Project | Stack | What it is |
+| Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[CampusLife](https://github.com/sadranosaurusrex/CampusLife)** | Flutter · Drift · Riverpod | Local-first bilingual (EN/FA) academic organizer with 12 SQLite tables, Jalali calendar, backup/restore & biometric/PIN lock |
-| **[soundify](https://github.com/sadranosaurusrex/soundify)** | Flutter · `just_audio` · `dio` | Spotify-inspired music streaming app with background playback, JWT auth & biometrics |
-| **[ImageProcessingWithAssemblyX86](https://github.com/sadranosaurusrex/ImageProcessingWithAssemblyX86)** | C · NASM x86-64 · AVX2 | SIMD image processing & 3×3 convolution kernels benchmarked against C baselines |
-| **[ROGUE](https://github.com/sadranosaurusrex/ROGUE)** | C · `ncurses` · SDL2 | Terminal roguelike dungeon crawler built for Sharif University FOP 2024 *(MIT)* |
-| **[Stardew-Valley](https://github.com/sadranosaurusrex/Stardew-Valley)** | Java 17 · LibGDX · GLSL | Group 53's multiplayer Stardew Valley-inspired game for Sharif University AP 2025 *(team fork)* |
-| **[LibraryManager](https://github.com/sadranosaurusrex/LibraryManager)** | Python · Jalali · Excel | Excel-backed personal library manager featuring a bilingual FA/EN web studio (`library_v2`) and legacy Tkinter UI |
-| **[phil_nlp-MongoDB](https://github.com/sadranosaurusrex/phil_nlp-MongoDB)** | C# · ASP.NET Core 8 · MongoDB · Python | Fork of `kcalizadeh/phil_nlp` adding parallel CSV-to-MongoDB ingestion & web/API viewer |
+| **[ImageProcessingWithAssemblyX86](https://github.com/sadranosaurusrex/ImageProcessingWithAssemblyX86)** | C11 · NASM x86-64 · AVX2/FMA · NumPy | Bit-exact 4-kernel SIMD image suite (up to **4.85×** over `gcc -O3 -march=native`) + pure-NumPy MNIST MLP (**95.90%** held-out accuracy, **4.67 µs/img**, **10.1×** over `-O3`, CI-verified) |
+| **[CampusLife](https://github.com/sadranosaurusrex/CampusLife)** | Flutter · Drift · Riverpod | Local-first bilingual (EN/FA) academic organizer with 12 SQLite tables, Jalali/Gregorian calendars, conflict detection, backup/restore & biometric/PIN lock |
+| **[soundify](https://github.com/sadranosaurusrex/soundify)** | Flutter · `just_audio` · `dio` | Music streaming client with HTTP Range streaming, background playback, automatic JWT refresh (`QueuedInterceptor`), OTP & biometric auth |
+| **[Stardew-Valley](https://github.com/sadranosaurusrex/Stardew-Valley)** | Java 17 · LibGDX · GLSL | Multiplayer farming/life-simulation game built by Group 53 for Sharif University AP 2025 *(team fork)* |
+| **[ROGUE](https://github.com/sadranosaurusrex/ROGUE)** | C · `ncurses` · SDL2 | Terminal roguelike dungeon crawler with procedural multi-floor generation, enemy AI, persistence & audio *(Sharif FOP 2024, MIT)* |
+| **[LibraryManager](https://github.com/sadranosaurusrex/LibraryManager)** | Python · JS · Jalali · Excel | Bilingual FA/EN personal library studio web app (fuzzy search, shelf map, analytics, backups) backed by `.xlsx` |
 
 ---
 
-### 📱 Mobile & Flutter
+## Additional Engineering & Research Labs
 
-| Repository | Description |
-| :--- | :--- |
-| [CampusLife](https://github.com/sadranosaurusrex/CampusLife) | Local-first bilingual academic organizer (Drift SQLite, Riverpod, Jalali/Gregorian, notifications, app lock) |
-| [soundify](https://github.com/sadranosaurusrex/soundify) | Music streaming app with `just_audio_background`, `dio`, `provider`, and biometric auth |
-| [ui_with_gorouter](https://github.com/sadranosaurusrex/ui_with_gorouter) | `go_router` demo featuring `StatefulShellRoute` bottom tabs, nested routes & auth-guard redirects |
-| [lifecycle_tracker](https://github.com/sadranosaurusrex/lifecycle_tracker) | Flutter + Android Kotlin app streaming native `Activity` lifecycle events over `MethodChannel` |
-| [food_rex](https://github.com/sadranosaurusrex/food_rex) | Early-stage Flutter dining app scaffold (Samad meal-program models & repository layer) |
+| Repository | Stack | Description |
+| :--- | :--- | :--- |
+| [Cross-Arch](https://github.com/sadranosaurusrex/Cross-Arch) | ASM · QEMU · GDB · Docker | Multi-architecture Assembly lab (MIPS, x86-64, RISC-V, ARM, s390x) *(fork of `ahmz1833/Cross-Arch` with x86-64 additions)* |
+| [phil_nlp-MongoDB](https://github.com/sadranosaurusrex/phil_nlp-MongoDB) | C# · ASP.NET Core 8 · MongoDB · Python | Fork of `kcalizadeh/phil_nlp` extended with parallel CSV-to-MongoDB ingestion & API viewer |
+| [UntillDawn2DGame](https://github.com/sadranosaurusrex/UntillDawn2DGame) | Java · LibGDX · LWJGL3 | 2D survival game built with LibGDX & Gradle |
+| [LibREXmanager](https://github.com/sadranosaurusrex/LibREXmanager) | Python | Zero-dependency OOP Python package & CLI (`librex`) with JSON persistence |
+| [lifecycle_tracker](https://github.com/sadranosaurusrex/lifecycle_tracker) | Flutter · Kotlin | Streams native Android `Activity` lifecycle events in real time via `MethodChannel` |
+| [ui_with_gorouter](https://github.com/sadranosaurusrex/ui_with_gorouter) | Flutter · `go_router` | `StatefulShellRoute` bottom tabs, nested routes & auth-guard redirects demo |
 
-### ⚙️ Systems, Assembly, C & C++
+<details>
+<summary><strong>Coursework, WIP & Learning Sandboxes</strong></summary>
 
-| Repository | Description |
-| :--- | :--- |
-| [ImageProcessingWithAssemblyX86](https://github.com/sadranosaurusrex/ImageProcessingWithAssemblyX86) | x86-64 AVX2 SIMD image filtering & convolution kernels in NASM Assembly with C test harnesses |
-| [Cross-Arch](https://github.com/sadranosaurusrex/Cross-Arch) | Multi-architecture Assembly lab (MIPS, x86-64, s390x, RISC-V, ARM) with QEMU/GDB/Docker *(fork of `ahmz1833/Cross-Arch`, active contributions)* |
-| [ROGUE](https://github.com/sadranosaurusrex/ROGUE) | Terminal roguelike dungeon crawler in C & `ncurses` with procedural floors & audio *(FOP 2024, MIT)* |
-| [FOP](https://github.com/sadranosaurusrex/FOP) | Early C & `ncurses` prototypes for FOP 2024: arrow-key menus, input validation & 4-floor map generator |
-| [MrioKrtWorl_DS-Project-1-2](https://github.com/sadranosaurusrex/MrioKrtWorl_DS-Project-1-2) | Initial C++ coordinate `node` class & validated `std::vector` input scaffolding for Data Structures |
+| Repository | Stack | Description |
+| :--- | :--- | :--- |
+| [food_rex](https://github.com/sadranosaurusrex/food_rex) | Flutter · Dart | Early-stage campus dining app scaffold (WIP) |
+| [FOP](https://github.com/sadranosaurusrex/FOP) | C · `ncurses` | Early C & `ncurses` prototypes for FOP 2024 |
+| [tamrin0101AP](https://github.com/sadranosaurusrex/tamrin0101AP) | Java | MVC console app for auth & group expense tracking |
+| [MrioKrtWorl_DS-Project-1-2](https://github.com/sadranosaurusrex/MrioKrtWorl_DS-Project-1-2) | C++ | Early Data Structures scaffolding |
+| [Music_Player](https://github.com/sadranosaurusrex/Music_Player) | Python · Flask | SoundCloud streamer fork (`Qarebaq/Music_Player`) |
+| [GrandNode](https://github.com/sadranosaurusrex/GrandNode) | C# · .NET Core | Learning workspace based on open-source GrandNode |
+| [RazorPagesFirstProject](https://github.com/sadranosaurusrex/RazorPagesFirstProject) | ASP.NET Core 8 | EF Core SQL Server CRUD learning project |
+| [MyMvcApp](https://github.com/sadranosaurusrex/MyMvcApp) | ASP.NET Core 9 | Starter MVC learning project |
+| [BlazorApp1](https://github.com/sadranosaurusrex/BlazorApp1) | Blazor Server | SQLite-backed learning app |
 
-### 🎮 Java & Game Development
-
-| Repository | Description |
-| :--- | :--- |
-| [Stardew-Valley](https://github.com/sadranosaurusrex/Stardew-Valley) | Group 53's Java 17 & LibGDX multiplayer farming/life-sim game *(Sharif AP 2025 classroom fork)* |
-| [UntillDawn2DGame](https://github.com/sadranosaurusrex/UntillDawn2DGame) | 2D Java survival game built with LibGDX, LWJGL3 & Gradle |
-| [tamrin0101AP](https://github.com/sadranosaurusrex/tamrin0101AP) | Java MVC console app for user authentication & group expense tracking |
-| [Workshop](https://github.com/sadranosaurusrex/Workshop) | Minimal Java Hello World workshop starter |
-| [Tamrin3GDX](https://github.com/sadranosaurusrex/Tamrin3GDX) | Placeholder repository (no source code committed yet) |
-
-### 🐍 Python, Data & NLP
-
-| Repository | Description |
-| :--- | :--- |
-| [LibraryManager](https://github.com/sadranosaurusrex/LibraryManager) | Excel-backed personal library manager with bilingual FA/EN web studio & legacy Tkinter UI |
-| [LibREXmanager](https://github.com/sadranosaurusrex/LibREXmanager) | Minimal zero-dependency OOP Python package & CLI (`librex`) for cataloging books in JSON |
-| [phil_nlp-MongoDB](https://github.com/sadranosaurusrex/phil_nlp-MongoDB) | Philosophy NLP fork (`kcalizadeh/phil_nlp`) extended with ASP.NET Core 8 + MongoDB ingestion & UI |
-| [Music_Player](https://github.com/sadranosaurusrex/Music_Player) | Flask + `yt-dlp` SoundCloud streamer & downloader *(fork of `Qarebaq/Music_Player`)* |
-
-### 🌐 .NET / ASP.NET Core Web
-
-| Repository | Description |
-| :--- | :--- |
-| [GrandNode](https://github.com/sadranosaurusrex/GrandNode) | Development & learning workspace based on the open-source GrandNode e-commerce platform (.NET Core 3.1, MongoDB) |
-| [RazorPagesFirstProject](https://github.com/sadranosaurusrex/RazorPagesFirstProject) | ASP.NET Core 8 Razor Pages learning project with EF Core SQL Server CRUD |
-| [MyMvcApp](https://github.com/sadranosaurusrex/MyMvcApp) | Starter ASP.NET Core 9 MVC web application |
-| [BlazorApp1](https://github.com/sadranosaurusrex/BlazorApp1) | ASP.NET Core 8 Blazor Interactive Server learning app with SQLite form |
+</details>
 
 ---
 
 <div align="center">
-  <sub>Built by <a href="https://github.com/sadranosaurusrex">@sadranosaurusrex</a></sub>
+  <sub><code>sudo apt install Sadranosaurusrex</code> · <a href="https://github.com/sadranosaurusrex">@sadranosaurusrex</a></sub>
 </div>
